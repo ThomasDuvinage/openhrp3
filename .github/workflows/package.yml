@@ -12,6 +12,7 @@ jobs:
     with:
       update-stable-and-head: true
       with-openrtm2: true
+      main-branch: "ubuntu2204+rtm2"
 
       # deps: '["gergondet/hrpsys-base"]' # TODO reset this when hrpsys-base CI will be fixed
       matrix: |
